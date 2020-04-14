@@ -100,3 +100,28 @@ mutation CreateExperience($input: CreateExperienceInput!) {
   }
 }
 ```
+
+
+## Projects  
+
+```
+mutation CreateProject($input: CreateProjectInput!) {
+  createProject(input: $input) {
+    id
+    decoration
+    period
+    title
+    tech
+    introduction
+    content {
+      id
+      title
+      content
+    }
+    git_url
+    detail_url
+  }
+}
+```
+
+
