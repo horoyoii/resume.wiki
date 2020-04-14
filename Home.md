@@ -17,3 +17,8 @@ Welcome to the resume wiki!
 #### git-pages를 통한 static file 배포 환경   
 
 [링크](https://github.com/horoyoii/resume/wiki/git-pages-%EB%A5%BC-%ED%86%B5%ED%95%9C-%EB%B0%B0%ED%8F%AC)  
+
+
+#### 참고  
+
+[튜토리얼1](https://dashbird.io/blog/serverless-react-graphql/)  
