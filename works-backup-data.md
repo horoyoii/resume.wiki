@@ -141,5 +141,18 @@ mutation CreateArt($input: CreateArtInput!) {
 }
 
 =======================================================================
+{
+  "input": {
+    "deco": "필요해서 만든",
+    "title": "스마트 폰으로 노트북 종료시키는 시스템",
+    "period": "2019.08",
+		"tech":["Go", "gin-gonic", "Android", "EC2"],
+    "introduction": "도서관에서 공부하다 노트북을 켜고 자리를 오래 비우는 경우가 종종 있어, 스마트 폰으로 노트북을 종료시키는 어플을 만들었습니다.",
+    "subtitle" : ["Long polling을 통한 server push"],
+    "content" : ["학교망 내에서 노트북을 사용했기에, aws의 중개 서버로부터 노트북의 데몬 프로세스가 Long polling으로 종료 명령을 받게 구성하였습니다."],
+    "git_url": "https://github.com/horoyoii/shutdown"
+  }
+}
 
 
+==============================
